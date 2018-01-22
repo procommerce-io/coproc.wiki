@@ -20,22 +20,18 @@
 
 ### Why my address keeps changing?
 
-To protect your privacy, the BitPay wallet generates new addresses automatically once you use a bitcoin address once. 
+To protect your privacy, the BitPay wallet generates new addresses automatically once you use a Procurrency address once. 
 
-All bitcoin transactions are public, traceable, and permanently stored in the Bitcoin network. For these reasons, bitcoin addresses should only be used once and users must be careful not to disclose their addresses. When addresses are re-used, they allow others to much more easily and reliably determine that the address being reused is yours. 
+All procurrency transactions are public, traceable, and permanently stored in the Procurrency network. For these reasons, procurrency addresses should only be used once and users must be careful not to disclose their addresses. When addresses are re-used, they allow others to much more easily and reliably determine that the address being reused is yours. 
 
 ### Why creating a transaction proposal lock my balance and is significantly higher than the proposal amount?
 
-Because it locks the inputs which usually do not exactly match the output amounts. For example, if the input is worth 50 BTC but you only want to send 25 BTC, Bitcoin will create two outputs worth 25 BTC one to the destination, and one back to you ( change ). Then 50 BTC gets locked until the transaction is broadcasted.
-
-### Copay requires high fees for low amounts transactions?
-
-The parameter used for the fee calculation is the TX size, not the output amount. So, this could happen when you have many small inputs in your wallet, so you need to use all (or most) of them to build the transaction and your fee will be increase significantly. For a more detailed explanation check this contributor comment: https://github.com/bitpay/copay/issues/5164#issuecomment-265569494. This could be useful too: https://github.com/bitpay/copay/issues/4803#issuecomment-254496226.
+Because it locks the inputs which usually do not exactly match the output amounts. For example, if the input is worth 50 PROC but you only want to send 25 PROC, Bitcoin will create two outputs worth 25 PROC one to the destination, and one back to you ( change ). Then 50 PROC gets locked until the transaction is broadcasted.
 
 ### I always get "Insufficient funds for fee" when trying to send?
 
 This happens when you have insufficient funds to pay the fee amount of the transaction you are trying to send.
-It could be possible that you have a ton of very small inputs that are no economical worthy to send (check: https://github.com/bitpay/copay/wiki/COPAY---FAQ#copay-requires-high-fees-for-low-amounts-transactions). You can get an idea of your "usable" balance by trying to send all (using the send all feature) funds to other wallet.  
+It could be possible that you have a ton of very small inputs that are no economical worthy to send. You can get an idea of your "usable" balance by trying to send all (using the send all feature) funds to other wallet.  
 
 ### I forgot my wallet spending password. Is there a method to reset it?
 
@@ -45,7 +41,7 @@ However, if you have backed up your wallet, you can delete it and then restore i
 
 ### Can a transaction be reversed?
 
-No, a bitcoin transaction which has already been broadcast to the network cannot be reversed. This is an important feature of the bitcoin protocol which prevents payment fraud.
+No, a Procurrency transaction which has already been broadcast to the network cannot be reversed. This is an important feature of the bitcoin protocol which prevents payment fraud.
 
 ### If copay.io disappears. Is there a procedure to recover my funds?
 
